@@ -1,0 +1,9 @@
+{"time": "2026-12-26T07:01:01Z", "event": "failure", "user": "golam", "ip": "127.0.0.1", "failures": 1}
+{"time": "2026-12-26T07:01:27Z", "event": "failure", "user": "python check.py", "ip": "127.0.0.1", "failures": 1}
+{"time": "2026-12-26T07:03:53Z", "event": "failure", "user": "tara.menon", "ip": "127.0.0.1", "failures": 1}
+{"time": "2026-12-26T07:04:14Z", "event": "failure", "user": "tara.menon", "ip": "127.0.0.1", "failures": 2}
+{"time": "2026-12-26T07:04:41Z", "event": "failure", "user": "tara.menon", "ip": "127.0.0.1", "failures": 3}
+{"time": "2026-12-26T07:04:46Z", "event": "failure", "user": "tara.menon", "ip": "127.0.0.1", "failures": 4}
+{"time": "2026-12-26T07:04:52Z", "event": "failure", "user": "tara.menon", "ip": "127.0.0.1", "failures": 5}
+{"time": "2026-12-26T07:04:52Z", "event": "lockout", "user": "tara.menon", "ip": "127.0.0.1", "failures": 5, "until": "2026-12-26T07:05:52Z"}
+{"time": "2026-12-26T07:04:58Z", "event": "refused", "user": "tara.menon", "ip": "127.0.0.1", "reason": "account locked", "seconds_left": 55}
