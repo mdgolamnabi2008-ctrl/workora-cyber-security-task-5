@@ -4,7 +4,7 @@ A sign-in guard that slows and then stops password guessing: short waits after w
 
 **Built for:** Workora Cyber Security, Task 5 (Login Attempt Control System)
 
-![The tool running in a terminal](final-check.pngpassword-spraying.png)
+![The tool running in a terminal](final-check.png)(password-spraying.png)
 ## What it does
 
 - Counts wrong passwords in a row for each account, whatever the capitals or spaces in the name
